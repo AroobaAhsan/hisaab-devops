@@ -68,3 +68,4 @@ cp config.env.example config.env && nano config.env
 | `load-test.sh` | Generates load to demonstrate autoscaling |
 
 Run the app locally without any cloud: `docker compose up --build` → http://localhost:8080
+Deployed and maintained by Arooba Ahsan (SP23-BSE-042)
